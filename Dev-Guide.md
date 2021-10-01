@@ -1,4 +1,4 @@
-Use this dev guide to help you get started with working on gopher-wood.
+Use this dev guide to help you get started with working on **gopher-wood**.
 
 ## Setup
 
@@ -6,7 +6,7 @@ You will need node and npm installed. Once these have been installed, simply clo
 
 ## Hosting
 
-gopher-wood is hosted on Hostinger. Make sure you get the credentials from vcheeze so you can access the account. We have set up an Ubuntu 20.04 server, using pm2 and Nginx to serve the web app.
+**gopher-wood** is hosted on Hostinger. Make sure you get the credentials from vcheeze so you can access the account. We have set up an Ubuntu 20.04 server, using pm2 and Nginx to serve the web app.
 
 
 We utilize [Hostinger](https://www.hostinger.com)'s VPS plan to host the app. The domain is currently bought from [GoDaddy](https://www.godaddy.com). The server that we have chosen in Hostinger is an Ubuntu 20.04 server. [Digital Ocean](https://www.digitalocean.com) has a lot of neat tutorials for Ubuntu, and for different versions as well, so it's definitely worth checking out what they have.
